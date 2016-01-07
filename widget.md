@@ -1,0 +1,1 @@
+Пример виджета - http://brandymint.github.io/kiosk-public-static-v2/react/product-card-widget-on-site.html
